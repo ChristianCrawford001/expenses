@@ -36,3 +36,8 @@ The app is written in Dart. The chart uses [fl_chart](https://pub.dev/packages/f
 | `lib/widgets/new_expense.dart` | The form for a new expense, and its input checks |
 | `lib/widgets/chart/chart.dart` | The pie chart |
 | `lib/models/expense.dart` | What an expense is, and the totals for each category |
+
+## Credits
+
+The base app comes from a Flutter course. I extended it with the last 7 days filter, and replaced the
+original bar chart with a pie chart.
